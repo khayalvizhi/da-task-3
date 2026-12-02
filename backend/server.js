@@ -1,6 +1,8 @@
 const dns = require("dns");
 
-dns.setServers(["10.14.176.234"]);
+if (process.env.NODE_ENV !== "production") {
+  dns.setServers(["10.14.176.234"]);
+}
 const express = require("express");
 const mongoose = require("mongoose");
 const cors = require("cors");
