@@ -2,6 +2,14 @@
 
 A full-stack restaurant website built with React, TypeScript, Tailwind CSS, Node.js, Express, and MongoDB. SAVORA provides a responsive restaurant experience with a category-based menu and a persistent shopping cart.
 
+## 🌐 Live Demo
+
+🚀 **Visit Website:** https://savora-fullstack.vercel.app/
+
+### Backend API
+- **Backend:** https://savora-backend-2bin.onrender.com
+- **Menu API:** https://savora-backend-2bin.onrender.com/items
+
 ## Features
 
 ### Frontend
