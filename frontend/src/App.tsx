@@ -13,7 +13,8 @@ import AboutPage from "./pages/AboutPage";
 import OffersPage from "./pages/OffersPage";
 import ContactPage from "./pages/ContactPage";
 
-const API_URL = "http://localhost:5000";
+const API_URL =
+  import.meta.env.VITE_API_URL || "http://localhost:5000";
 
 // Generate a unique browser session ID
 function getSessionId() {
