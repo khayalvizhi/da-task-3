@@ -180,10 +180,3 @@ Through this project, I practised:
 - Implementing persistent cart functionality.
 - Organising a full-stack application into frontend and backend folders.
 
-## Author
-
-**Khayalvizhi**
-
-GitHub: https://github.com/khayalvizhi
-
-Task 3 repository: https://github.com/khayalvizhi/da-task-3
